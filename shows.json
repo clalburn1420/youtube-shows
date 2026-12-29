@@ -1,0 +1,15 @@
+{
+  "id": "community.youtube-shows",
+  "version": "1.0.0",
+  "name": "YouTube shows",
+  "description": "A few YouTube channels as shows, with seasons and episodes. Videos play from YouTube.",
+  "row": "YouTube shows",
+  "prefix": "ytshows-",
+  "episodesPerSeason": 25,
+  "firstFill": 500,
+  "shows": [
+    { "key": "maizen", "name": "JJ and Mikey", "channel": "UCJHBJ7F-nAIlMGolm0Hu4vg", "description": "JJ and Mikey build, battle and solve their way through Minecraft. From the Maizen channel on YouTube." },
+    { "key": "milochip", "name": "Milo and Chip", "channel": "UC_NqVr5AA1vziN0ZLR-QiLw", "description": "Milo and Chip take on Minecraft build challenges and secret rooms. From the Milo and Chip channel on YouTube." },
+    { "key": "tylersnowi", "name": "Tyler and Snowi", "channel": "UCzzF1kdBgwv5RB6rbB6kVSA", "description": "Tyler the dog and Snowi the fox play Roblox games together. From the Tyler & Snowi channel on YouTube." }
+  ]
+}
